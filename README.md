@@ -1,6 +1,6 @@
 # Give Claude a real birth chart: a prompt kit for the Asterwise MCP server
 
-Claude can talk about astrology fluently, but it cannot compute where the planets were. Ask it for a birth chart on its own and it produces a plausible chart from memory that is wrong in ways you cannot see. Connect the [Asterwise MCP server](https://asterwise.com/mcp/) and the same question makes Claude call a real ephemeris: every position comes from the Swiss Ephemeris, [checked against NASA JPL Horizons](https://asterwise.com/accuracy/), and Claude reasons over verified numbers.
+Claude can talk about astrology fluently, but it cannot compute where the planets were. Ask it for a birth chart on its own and it produces a plausible chart from memory that is wrong in ways you cannot see. Connect the [Asterwise MCP server](https://asterwise.com/mcp/) and the same question makes Claude call a real ephemeris: every position comes from Asterwise Ephemeris (NASA JPL DE440), [checked against NASA JPL Horizons](https://asterwise.com/accuracy/), and Claude reasons over verified numbers.
 
 These prompts are the ones that reliably trigger the right tool. Copy them, replace the birth details, and keep the phrasing; the wording is what steers Claude to the tool rather than to its memory.
 
