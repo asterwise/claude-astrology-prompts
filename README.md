@@ -36,11 +36,11 @@ Give me the full Vedic birth chart for [name], born [date] at [time] in [city, c
 For the same birth, which Vimshottari mahadasha and antardasha am I in right now, when does each end, and what does the current antardasha lord suggest for the next twelve months?
 ```
 
-**3. Compatibility, with the veto shown separately** — `asterwise_get_compatibility`
+**3. Compatibility, with Rajju and Vedha shown separately** — `asterwise_get_compatibility`
 ```
-Check Vedic marriage compatibility between [person 1: name, date, time, city] and [person 2: name, date, time, city]. Give me the Ashtakoot score out of 36, and separately tell me whether Rajju or Vedha applies and what that means.
+Check Vedic marriage compatibility between [person 1: name, date, time, city] and [person 2: name, date, time, city]. Give me the Ashtakoot score out of 36, and separately tell me whether Rajju or Vedha is present, whether it still counts after the classical exception, and what that means.
 ```
-Asking for the veto separately matters: in the classical method Rajju or Vedha stops a match regardless of the score, and the tool returns them as separate fields so Claude cannot blend them into the points.
+Asking for Rajju and Vedha separately matters: they are South Indian checks shown beside the score, not points. The tool says whether each still counts after the Kalaprakasika (1917) sign-lord exception, so Claude keeps them apart from the score. Background: [Rajju and Vedha in kundli matching](https://asterwise.com/blog/rajju-vedha-kundli-matching/).
 
 **4. Today's panchanga and Rahu Kaal** — `asterwise_get_panchanga`, `asterwise_get_rahu_kaal`
 ```
