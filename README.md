@@ -8,8 +8,11 @@ Worked example with the full chart: [asterwise.com/proof](https://asterwise.com/
 
 ## Connect first
 
-- **Claude.ai and the Claude apps**: Settings, Connectors, Add custom connector, URL `https://mcp.asterwise.com/mcp`. Sign in with your Asterwise account when the browser opens and approve. Free tier: 500 calls a month, no card.
-- **Claude Desktop with a config file**, **Cursor**, **Windsurf** and other MCP clients: the JSON snippets are on [asterwise.com/mcp](https://asterwise.com/mcp/).
+- **Claude (web, desktop and phone)**: [open Asterwise in Claude](https://claude.ai/directory/connectors/asterwise), press **Connect** and sign in with a free Asterwise account.
+- **ChatGPT**: [open Asterwise in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a95a153b9d88191afb2726c2a73c698), connect it and sign in.
+- **Cursor**, **Windsurf** and other MCP clients: the setup for each app is on [asterwise.com/mcp](https://asterwise.com/mcp/).
+
+The free plan has 500 calls a month and needs no card.
 
 ## The honesty test
 
